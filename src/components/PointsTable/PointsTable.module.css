@@ -1,0 +1,49 @@
+.headerCell {
+	font-weight: bold !important;
+	font-size: 11px;
+	line-height: 13px;
+	background: #ebebeb !important;
+	color: #21333f !important;
+}
+
+.index {
+	width: 60px;
+}
+
+.house {
+	width: 140px;
+}
+
+.activeRow {
+	background: #f2f2f2;
+}
+
+.row:hover {
+	background: #f2f2f2;
+}
+
+.row {
+	height: 26px !important;
+}
+
+.buttonIcon {
+	fill: #48535a;
+	min-width: 18px;
+	min-height: 18px;
+}
+
+.table {
+	max-height: 300px;
+	margin: 0 0 !important;
+}
+
+.tableContainer {
+	flex-grow: 1;
+	overflow-y: scroll;
+}
+
+.tableContainer[data-error="true"] {
+	overflow-y: hidden;
+	border: 1px solid #ED4C5C;
+	border-radius: 5px;
+}

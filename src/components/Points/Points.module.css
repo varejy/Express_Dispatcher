@@ -1,0 +1,46 @@
+.points {
+  margin: 10px 0;
+}
+
+.pointsScroll {
+  padding: 9px 24px;
+  margin: 7px 0 15px 0px;
+  /* max-height: 470px;
+  overflow-y: auto; */
+  border: 1px solid #dee0e2;
+  border-radius: 10px;
+}
+
+.fieldsWrapper {
+  display: flex;
+  /* flex-direction: column; */
+  gap: 20px;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 19px;
+  color: #21333f;
+  margin-top: 16px;
+}
+
+.defaultFields {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0 25px;
+}
+
+.fullWidth {
+  width: 380px;
+}
+
+.localNumber {
+  width: 104px;
+}
+
+.columnStyle {
+  gap: 7px;
+  display: flex;
+  flex-direction: column;
+}

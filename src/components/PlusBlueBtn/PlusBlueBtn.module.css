@@ -1,0 +1,10 @@
+.blueButton {
+  background: #03a9f4 !important;
+  border-radius: 5px !important;
+  width: 28px !important;
+  height: 28px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  color: #ffffff !important;
+}

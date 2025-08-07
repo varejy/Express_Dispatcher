@@ -1,0 +1,51 @@
+.filters {
+  display: flex;
+  gap: 9px;
+}
+
+.filter {
+  height: 28px;
+  cursor: pointer;
+  width: 28px;
+  background-color: #dee0e2;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.streets {
+  fill: #647079;
+}
+
+.objects {
+  background: url(./incons/object.svg) no-repeat center #dee0e2;
+}
+
+.any {
+  background: url(./incons/any.svg) no-repeat center #dee0e2;
+}
+
+.streetsActive {
+  fill: #03a9f4;
+}
+
+.objectActive {
+  background: url(./incons/objectActive.svg) no-repeat center #dee0e2;
+}
+
+.anyActive {
+  background: url(./incons/anyActive.svg) no-repeat center #dee0e2;
+}
+
+.streets:hover {
+  fill: #03a9f4;
+}
+
+.objects:hover {
+  background: url(./incons/objectActive.svg) no-repeat center #dee0e2;
+}
+
+.any:hover {
+  background: url(./incons/anyActive.svg) no-repeat center #dee0e2;
+}

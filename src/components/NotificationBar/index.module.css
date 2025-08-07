@@ -1,0 +1,77 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  border-left: 1px solid #e4e6e7;
+  background-color: #f6f6f6;
+  height: 100%;
+  padding: 15px 0 15px 0;
+  width: 57px;
+}
+
+.nav {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background-color: #ebebeb;
+  background-position: center center;
+  border-radius: 25px;
+  background-repeat: no-repeat;
+}
+
+.notifications {
+  background-image: url(./images/notifications.svg);
+}
+
+.notificationsActive {
+  background-image: url(./images/notificationsActive.svg);
+}
+
+.chat {
+  background-image: url(./images/chat.svg);
+}
+
+.chatActive {
+  background-image: url(./images/chatActive.svg);
+}
+
+.softFon {
+  background-image: url(./images/settings_phone_24px.svg);
+}
+
+.softFonActive {
+  background-image: url(./images/settings_phone_Active.svg);
+}
+
+.cars {
+  background-image: url(./images/noun_Traffic.svg);
+}
+
+.carsActive {
+  background-image: url(./images/noun_TrafficActive.svg);
+}
+
+.drivers {
+  background-image: url(./images/noun_Taxi\ Driver.svg);
+}
+
+.driversActive {
+  background-image: url(./images/noun_Taxi\ DriverActive.svg);
+}
+
+.map {
+  background-image: url(./images/clarity_map-solid.svg);
+}
+
+.mapActive {
+  background-image: url(./images/clarity_map-solidActive.svg);
+}
+
+.preview {
+  background-image: url(./images/noun-preview.svg);
+}
+
+.previewActive {
+  background-image: url(./images/noun-previewActive.svg);
+}

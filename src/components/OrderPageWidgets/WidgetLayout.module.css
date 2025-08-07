@@ -1,0 +1,85 @@
+.tabs {
+    height: 100%;
+}
+
+.map {
+    height: calc(100% - 55px);
+    width: 565px;
+    position: absolute;
+    top: 6px;
+    right: 6px;
+}
+
+.mapContainer {
+    display: grid;
+    height: 99%;
+    grid-template-rows: 1fr 16.8fr;
+    border-left: 1px solid rgba(33, 51, 63, 0.1);
+}
+
+.mapHeader {
+    height: 40px;
+    background: #ffffff;
+    padding: 4px 12px;
+}
+
+.tabs {
+    position: relative;
+    height: 100%;
+    z-index: 3;
+}
+
+.tabs > div:first-child {
+    display: flex !important;
+}
+
+.tabs > div:first-child {
+    background: #ebebeb !important;
+    padding: 8px 8px 0 !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-bottom: 0px solid #d4d4d5 !important;
+    position: relative;
+}
+
+.panel {
+    padding: 0 0 !important;
+}
+
+.closeIcon {
+    width: 6.98px;
+    height: 6.98px;
+    cursor: pointer;
+    fill: #9BA3A8;
+}
+
+.dragIcon {
+    width: 12px;
+    height: 12px;
+    cursor: grab;
+    fill: #9BA3A8;
+}
+
+
+/* dublication */
+
+.tab {
+    display: flex !important;
+    align-items: center !important;
+    gap: 3.5px;
+    border-top-right-radius: 7px !important;
+    border-top-left-radius: 7px !important;
+    background: #ebebeb !important;
+    padding: 8px 5px !important;
+    cursor: pointer;
+}
+
+.tabs .active {
+    background: #fff !important;
+    color: #03a9f4 !important;
+}
+
+.tabs::-webkit-scrollbar {
+    height: 3px;
+    cursor: pointer;
+}

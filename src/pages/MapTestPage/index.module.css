@@ -1,0 +1,35 @@
+.main {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.tabPanelFullSize { 
+  width: 100%;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.polygonTab { 
+  width: 100%;
+  height: 100%;
+}
+
+.panel {
+  display: flex;
+  gap: 20px;
+}
+
+.mapWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.map {
+  position: sticky;
+  top: 40px;
+}

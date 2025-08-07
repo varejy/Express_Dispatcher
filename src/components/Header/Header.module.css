@@ -1,0 +1,52 @@
+.logo {
+  height: 28px;
+  width: 93px;
+  background: url("./images/Group\ 9012.png") no-repeat;
+}
+
+.border {
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0 0 0 16px;
+}
+
+.logout {
+  background: url(./images/Logout.png);
+}
+
+.settings {
+  background: url(./images/settings.png);
+}
+
+.widthRightItems {
+  min-width: 122px;
+}
+
+.settingWrapper {
+  width: 157px;
+}
+
+.settingsItem {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.displayFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lang {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.subTitle {
+  font-style: normal;
+  font-weight: normal !important;
+  font-size: 12px !important;
+  line-height: 14px !important;
+  color: rgba(255, 255, 255, 0.7);
+}

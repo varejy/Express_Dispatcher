@@ -1,0 +1,173 @@
+.wrapper {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  top: 0px;
+  position: sticky;
+}
+
+.minWidth {
+  min-width: 473px;
+}
+
+.minHeight {
+  min-height: 544px;
+}
+
+.wrapper > .mapTips {
+  text-align: center;
+  position: absolute;
+  z-index: 9999999;
+  left: 100%;
+  width: 340px;
+}
+
+.polygonsVisibleBtn {
+  position: absolute;
+  bottom: 5px;
+  left: 14px;
+  width: 90px;
+  height: 29px;
+  padding: 6px;
+  border: 1px solid #c2bfba;
+  box-shadow: 0px 0px 1px black;
+  z-index: 99999;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.newMarkerBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 99999;
+}
+
+.marker {
+  background-color: rgb(33, 51, 63);
+  color: white;
+  display: flex;
+  justify-content: center;
+  width: 40px;
+  height: 18px;
+  margin: 0px auto;
+  border-radius: 10px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 17px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.marker::after {
+  content: "";
+  position: absolute;
+  left: 44px;
+  bottom: 16px;
+  border: 6px solid transparent;
+  border-top: 11px solid rgb(33, 51, 63);
+}
+
+.carMarkerIcon {
+  position: absolute;
+  right: 43px;
+  top: -8px;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  fill: #21333F;
+  border-radius: 100%;
+  background-color: #FFF509;
+  border: 1px solid rgba(33, 51, 63, 0.3);
+}
+
+.carMarker {
+  background-color: rgb(14, 163, 76);
+  display: flex;
+  justify-content: center;
+  width: 56px;
+  height: 24px;
+  float: right;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 17px;
+  display: flex;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.carMarker::after {
+  content: "";
+  position: absolute;
+  left: 44px;
+  bottom: 15px;
+  border-top: 12.31px solid rgb(14, 163, 76);
+  border-right: 20.43px solid transparent;
+}
+
+.markerPoint {
+  background-color: #ff0000;
+  display: flex;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  margin: 0px auto;
+  border-radius: 15px;
+  align-items: center;
+  border: 2px solid #fff;
+}
+
+.pin {
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3px !important;
+  width: 10px;
+  height: 10px;
+  margin: 0px auto;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.pin:after {
+  content: "";
+  position: absolute;
+  left: 45px;
+  bottom: 24px;
+  border: 5px solid transparent;
+  border-top: 9px solid #fff;
+}
+
+.point {
+  background-color: #ff0000;
+  display: flex;
+  justify-content: center;
+  width: 4px;
+  height: 3px;
+  margin: 0px auto;
+  border-radius: 50%;
+  align-items: center;
+}
+
+.polygonsVisibleBtnColored {
+  position: absolute;
+  bottom: 5px;
+  left: 133px;
+  width: 140px;
+  height: 29px;
+  padding: 6px;
+  border: 1px solid #c2bfba;
+  box-shadow: 0px 0px 1px black;
+  z-index: 99999;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+}

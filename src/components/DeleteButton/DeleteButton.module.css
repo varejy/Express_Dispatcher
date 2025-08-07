@@ -1,0 +1,19 @@
+.deleteButton {
+  height: 32px;
+  width: 32px;
+  border: 1px solid rgba(33, 51, 63, 0.1) !important;
+  background: #ebebeb !important;
+  border-radius: 5px !important;
+}
+
+.deleteButton > .deleteIcon {
+  background: url(./images/delete.svg) no-repeat;
+  width: 32px;
+  height: 32px;
+  background-position: center;
+}
+
+.small {
+  width: 28px;
+  height: 28px;
+}

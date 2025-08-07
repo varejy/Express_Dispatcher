@@ -1,0 +1,10 @@
+.buttonsWrapper {
+}
+
+.button {
+  width: 86px;
+  height: 36px;
+
+  background: #ebebeb;
+  border-radius: 3px;
+}

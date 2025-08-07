@@ -1,0 +1,7 @@
+.saveButton { 
+    height: 32px;
+    width: 32px;
+
+    background: #EBEBEB !important;
+    border-radius: 5px !important;
+}

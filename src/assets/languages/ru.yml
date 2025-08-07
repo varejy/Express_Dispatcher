@@ -1,0 +1,1199 @@
+rolesprice: &price Цена
+percent: &percent "%"
+noncash: &noncash БН
+balance: &balance Баланс
+bonusBalance: &bonusBalance Бонусный баланс
+bonusRides: &bonusRides Бонусные поездки
+rideNumber: &rideNumber Номер поездки
+rideCount: &rideCount Кол-во поездок
+total: &total Всего
+max: &max Макс.
+min: &min Мин.
+point: &point Точка
+point_on_map: &point_on_map Точка на карте
+confirm: &confirm Подтвердить
+choose: &choose Выбрать
+select_all: &select_all Выбрать все
+close: &close Закрыть
+close_all: &close_all Закрыть все
+clear: &clear Очистить
+edit: &edit Изменить
+edit_short: &edit_short Измен.
+edit2: &edit2 Редактировать
+ok: &ok Ок
+save: &save Сохранить
+cancel: &cancel Отмена
+cancel_changes: &cancel_changes Отменить изменения
+by_default: &by_default По умолчанию
+generate: &generate Сформировать
+add: &add Добавить
+replace: &replace Заменить
+none: &none Нету
+unspecified: &unspecified Не указано
+createion: &createion Создание
+# # # Подача -- //TODO: name properly
+company: &company Компания
+execution: &execution Выполнение
+client: &client Клиент
+status: &status Статус
+driver: &driver Водитель
+notes: &notes Заметки
+params: &params Параметры
+route_length: &route_length Длина маршрута
+idle_time: &idle_time Время простоев
+hourly: &hourly Почасовка
+out_of_town: &out_of_town В т.ч. загород
+additional_cost: &additional_cost Доп. стоимость
+no_city_chosen: Город не выбран
+from: &from с
+to: &to до
+from_capitalized: &from_capitalized С
+to_capitalized: &to_capitalized До
+search: &search Поиск
+today: &today Сегодня
+date: &date Дата
+speed: &speed Скорость
+accuracy: &accuracy Точность
+altitude: &altitude Альтитуда
+unnamed: &unnamed Безымянный
+address: &addreess Адрес
+gender: &gender Пол
+
+genders:
+  unspecified: *unspecified
+  male: Мужской
+  female: Женский
+
+userStatus:
+  active: Активен
+  blacklist_warning: В черном списке (предупреждение)
+  blacklist_ban: В черном списке (запрет)
+  blocked: Заблокирован
+
+executors_statuses:
+  online: Онлайн
+  offline: Офлайн
+
+order_status:
+  creating: Создание
+  created: Создан
+  instant_distribution: Быстрый автопоиск
+  distribution: Автопоиск
+  redistribution: Повторный автопоиск
+  distribution_and_free_wave: Автопоиск и свободный эфир
+  free_wave: Свободный эфир
+  assigned_manually: Назначен вручную
+  executing: Выполнение
+  closed: Закрыт
+
+table:
+  totalOrders: Всего заказов
+  totalColumns: Всего столбцов
+
+  columnModal:
+    title: Настроить столбцы
+    selectedColumns: Выбранные столбцы
+
+tableColumns:
+  carClasses:
+    checkbox: Флажок
+    active: Активный
+    name: Название
+    company: Компания
+    branch: Филиал
+
+  vehicleTypes:
+    checkbox: Флажок
+    active: Активный
+    name: Название
+    bodyType: Тип кузова
+    company: Компания
+    branch: Филиал
+
+  colors:
+    checkbox: Флажок
+    active: Активный
+    colorName: Цвет
+    assignedColor: Присвоенный цвет
+    company: Компания
+    branch: Филиал
+
+  objects:
+    checkbox: Флажок
+    active: Активный
+    name: Название
+    city: Город
+    street: Улица
+    house: Дом
+    coordinates: Координаты (сш, зд)
+    company: Компания
+    branch: Филиал
+    createdAt: Дата создания
+    properties: Свойства
+
+  objectGroups:
+    checkbox: Флажок
+    active: Активный
+    name: Название
+    company: Компания
+    branch: Филиал
+    createdAt: Дата создания
+    properties: Свойства
+
+  services:
+    checkbox: Флажок
+    active: Активный
+    name: Название
+    company: Компания
+    branch: Филиал
+    isExecutorRelated: К водителю
+    isVehicleRelated: К автомобилю
+
+  executors:
+    checkbox: Флажок
+    fullName: ФИО
+    callSign: Позывной
+    phone: Телефон
+    company: Компания
+    branch: Филиал
+    receiptDate: Дата приема
+    responsibleEmployee: Ответственный сотрудник
+    notes: Заметки
+
+  vehicles:
+    checkbox: Флажок
+    parkingNumber: Парк. номер
+    brand: Марка
+    model: Модель
+    class: Класс
+    bodyType: Тип кузова
+    registrationDate: Дата регистрации
+    responsibleEmployee: Ответственный сотрудник
+    company: Компания
+    branch: Филиал
+    color: Цвет
+    notes: Заметки
+
+  archiveOrders:
+    id: ID
+    index: Индекс
+    status: Статус заказа
+    orderNumber: Номер заказа
+    rideNumber: *rideNumber
+    totalRideCount: Общее число поездок
+    createDateOrder: Дата создания заказа
+    createTimeOrder: Время создания заказа
+    firstSector: Начальный сектор
+    lastSector: Конечный сектор
+    firstCity: Населённый пункт (Начальная точка)
+    lastCity: Населённый пункт (Конечная точка)
+    firstAddress: Начальный адрес
+    lastAddress: Конечный адрес
+    contragent: Контрагент
+    company: Компания
+    service: Филиал
+    fullName: Клиент
+    phone: Телефон
+    orderTime: Время заказа
+    orderDate: Дата заказа
+    idleTime: Время простоя
+    clientNote: Примечания
+    driverNote: Примечания для водителя
+    paymentMethod: Оплата
+    phoneTopUpAmount: Пополнение мобильного
+    tariff: Тариф
+    services: Услуги
+    params: Параметры
+    taxiClass: Класс
+    discount: Дисконт
+    transportationType: Транспортный тип
+
+  customers:
+    clients:
+      id: ID
+      fullName: ФИО
+      phones: Телефоны
+      birthday: Дата рождения
+      gender: *gender
+      email: E-mail
+      clientGroup: Группа клиентов
+      mainLoyaltyProgram: Основная программа лояльности
+      additionalLoyaltyProgram: Доп. программа лояльности
+      bonusCard: Бонусная карта
+      tariff: Тариф
+      defaultCarClass: Класс транспорта по умолчанию
+      totalOrderCount: Всего заказов
+      completedOrderCount: Успешних заказов
+      orderEstimationCount: Заказов - просчетов
+      canceledOrderCount: Отменённых заказов
+      canceledOrderCountNoCarFound: Заказов по отсутствию транспорта
+      balance: *balance
+      bonusBalance: *bonusBalance
+      bonusRides: *bonusRides
+      status: Статус
+      notes: Заметки
+
+added_one: Добавлен
+added: Добавлены
+
+changed: Изменен
+
+removed_one: Удален
+removed: Удалены
+
+field_set: Установлено значение поля
+field_changed: Изменено поле
+field_removed: Убрано поле
+
+filter:
+  apply: Применить фильтр
+  display: Отображать
+
+  options:
+    all: все
+    all_capitalized: Все
+    active: активные
+    active_capitalized: Активные
+    inactive: неактивные
+    inactive_capitalized: Неактивные
+
+users:
+  statuses:
+    active: Активный
+    blocked: Заблокированный
+    dismissed: Уволен
+
+executors:
+  statuses:
+    active: Активный
+    blocked: Заблокированный
+    dismissed: Уволен
+
+change_history:
+  system: Система
+
+  actions:
+    create: Создание
+    create_past: Создан пользователем <mark>{{user}}</mark>
+
+    update: Изменение
+    update_past: Изменен пользователем <mark>{{user}}</mark>
+
+    close: Закрытие
+    close_past: Закрыт пользователем <mark>{{user}}</mark>
+
+    revert: Возвращение из архива
+    revert_past: Возвращен из архива пользователем <mark>{{user}}</mark>
+
+    delete: Удаление
+    delete_past: Удален пользователем <mark>{{user}}</mark>
+
+  orders:
+    fields:
+      status_set: Статус установлен на <mark>{{new}}</mark>
+      status_change: Статус изменен с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      orderNote_set: Примечание установлено на <mark>{{new}}</mark>
+      orderNote_change: Примечание изменено с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      orderNumber_set: Номер заказа установлен на <mark>{{new}}</mark>
+      orderNumber_change: Номер заказа изменен с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      orderDate_set: Дата заказа установлена на <mark>{{new}}</mark>
+      orderDate_change: Дата заказа изменена с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      taxiService_set: Филиал установлен на <mark>{{new}}</mark>
+      taxiService_change: Филиал изменен с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      services_set: Услуги установлены на <mark>{{new}}</mark>
+      services_change: Услуги изменены с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      point_add: "Точка добавлена: <mark>{{value}}</mark>"
+      point_change: "Точка изменена с <mark>{{prev}}</mark> на <mark>{{new}}</mark>"
+      point_remove: "Точка удалена: <mark>{{value}}</mark>"
+
+      customer_add: "Клиент добавлен: <mark>{{value}}</mark>"
+      customer_change: "Клиент изменен с <mark>{{prev}}</mark> на <mark>{{new}}</mark>"
+      customer_remove: "Клиент удален: <mark>{{value}}</mark>"
+
+      passenger:
+        points_add: У пассажира <mark>{{name}}</mark> добавлена точка <mark>{{point}}</mark>
+        points_change: У пассажира <mark>{{name}}</mark> изменена точка с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+        points_remove: У пассажира <mark>{{name}}</mark> удалена точка <mark>{{point}}</mark>
+
+        # points_set: Точки установлены на <mark>{{new}}</mark>
+        # points_change: Точки изменены с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+        # customers_set: Точки установлены на <mark>{{new}}</mark>
+        # customers_change: Точки изменены с <mark>{{prev}}</mark> на <mark>{{new}}</mark>
+
+      unknown: Изменено не известное поле <mark>{{field}}</mark>
+
+  executors:
+    fields:
+      login: логина
+      status: статуса
+      callSign: позывной
+      notes: примечание
+      password: пароля
+      phonesItem_one: телефон
+      services: услуги
+      roles: должности
+      phonesItem: телефоны
+      taxiServicesItem_one: филиал
+      taxiServicesItem: филиалы
+      personalFilesItem_one: персональный файл
+      personalFilesItem: персональные файлы
+      passportFilesItem_one: файл паспорта
+      passportFilesItem: файлы паспорта
+      otherFilesItem_one: файл
+      otherFilesItem: файлы
+      defaultTaxiService: филиала по умолчанию
+      workingStatus: "на смене"
+      schedule: смена
+      name: имени
+      cars: автомобили
+      surname: фамилии
+      fatherName: отчества
+      person.birthday: дня рождения
+      person.country: страны
+      person.city: города
+      person.address: адреса
+      person.emails: почты
+      passport:
+        series: серии паспорта
+        number: номера паспорта
+        issuedBy: кем выдан паспорт
+        issuedAt: когда выдан паспорт
+        birthPlace: адреса прописки
+        residencePlace: адреса проживания
+      driverLicense:
+        series: серии лицензии
+        number: номера лицензии
+        issuedBy: кем выдана лицензия
+        issuedAt: когда выдана лицензия
+        category: категории
+        generalDrivingExperience: общий водительский стаж
+        birthPlace: адреса прописки
+        residencePlace: адреса проживания
+      bankCard:
+        number: номера карты
+        notes: заметок карты
+      individualProprietor:
+        series: серии ФОП
+        number: номера ФОП свидетельства
+        identificationNumber: ЕДРПОУ
+      taxId: ИНН
+
+  transport:
+    fields:
+      status: статуса
+      callSign: позывной
+      services: услуги
+      seats: места
+      executors: исполнители
+      taxiServicesItem_one: филиал
+      baseType: тип транспорта
+      settings: настройки
+      manufactureYear: год выпуска
+      vehicleNumber: номер кузова
+      registrationNumber: гос. номер
+      taxiServicesItem: филиалы
+      personalFilesItem_one: персональный файл
+      personalFilesItem: персональные файлы
+      otherFilesItem_one: файл
+      otherFilesItem: файлы
+      defaultTaxiService: филиала по умолчанию
+      passport:
+        series: серии паспорта
+        number: номера паспорта
+        issuedBy: кем выдан паспорт
+        issuedAt: когда выдан паспорт
+        birthPlace: адреса прописки
+        residencePlace: адреса проживания
+      driverLicense:
+        series: серии лицензии
+        number: номера лицензии
+        issuedBy: кем выдана лицензия
+        issuedAt: когда выдана лицензия
+        category: категории
+        generalDrivingExperience: общий водительский стаж
+        birthPlace: адреса прописки
+        residencePlace: адреса проживания
+      bankCard:
+        number: номера карты
+        notes: заметок карты
+      individualProprietor:
+        series: серии ФОП
+        number: номера ФОП свидетельства
+        identificationNumber: ЕДРПОУ
+      taxId: ИНН
+
+  users:
+    fields:
+      login: логина
+      status: статуса
+      callSign: позывной
+      notes: примечание
+      password: пароля
+      roles: роли
+      ipWhiteListItem_one: IP-адрес
+      ipWhiteListItem: IP-адреса
+      phonesItem_one: телефон
+      phonesItem: телефоны
+      taxiServicesItem_one: филиал
+      taxiServicesItem: филиалы
+      personalFilesItem_one: персональный файл
+      personalFilesItem: персональные файлы
+      passportFilesItem_one: файл паспорта
+      passportFilesItem: файлы паспорта
+      otherFilesItem_one: файл
+      otherFilesItem: файлы
+      rolesItem_one: роль
+      rolesItem: роли
+      defaultTaxiService: филиала по умолчанию
+      person.name: имени
+      person.surname: фамилии
+      person.fatherName: отчества
+      person.birthday: дня рождения
+      person.country: страны
+      person.city: города
+      person.address: адреса
+      person.emails: почты
+      passport.series: серии паспорта
+      passport.number: номера паспорта
+      passport.issuedBy: кем выдан паспорт
+      passport.issuedAt: когда выдан паспорт
+      passport.birthPlace: адреса прописки
+      passport.residencePlace: адреса проживания
+      taxId: ИНН
+
+units:
+  uah: грн.
+  km: км
+  kph: км/ч
+  meter: м.
+  mps: м/с
+  px: пикс.
+  day: дней
+  hour: час.
+  minute: мин.
+  second: сек.
+  millisecond: мс.
+
+close_order_modal:
+  title: &close_order "Закрыть заказ"
+
+search_types:
+  objects: "Объекты"
+  streets: "Улицы"
+  localObjects: "Локальные объекты"
+
+order_page:
+  header:
+    open_modal: "Создать заказ"
+    close_modal: *close_order
+    edit_modal: "Редактировать заказ"
+    copy_modal: "Копировать заказ"
+    assign_order: "Предварительное назначение заказа"
+
+  point_modal:
+    edit_title: "Редактирование точки"
+    create_title: "Создание точки"
+
+  executors:
+    total_online: В приложении
+    total_offline: Не в приложении
+    opened_schedule: Смена открыта
+    closed_schedule: Смена закрыта
+
+  previewer:
+    addPoint: "Добавить точку"
+    editPoint: "Редактировать точку"
+    pastePoint: "Вставить точку"
+    deletePoint: "Удалить точку"
+
+  order_form:
+    discount_plan: Скидка
+    top_up_phone: Пополнен. моб. номер
+    time: Время
+    company: Контрагент
+    full_name: ФИО
+    phone_number: Номер телефона
+    additional_phone: Доп. телефон
+    order_color: Цвет заказа
+    bg: Фон
+    text: Текст
+    current_ride_number: № текущей поездки
+    total_rides: Всего поездок
+    regular_customer: Постоянный клиент
+    line: линия
+    by_code: По коду
+
+    transportation_types:
+      passenger: Такси
+      cargo: Грузоперевозка
+
+    confirmation_methods:
+      by_code: По коду
+
+    code: Код
+    client_note: Примечания
+    driver_note: Примечания для водителя...
+    payment: Оплата
+    tariff: Тариф
+    params: *params
+    class: Класс
+    services: Услуги
+    cash: Наличные
+    card_payment: Оплата картой
+    basic: Базовый
+    business: Бизнес
+    standard: Стандарт
+
+    order_time:
+      title: Время заказа
+      now: На сейчас
+      later: Предварительный заказ
+
+    accumulative_discount: Накопит. скидка
+    withdraw: Снять
+    ride_bonus: Бонус поездки
+    extra_charge: Наценка
+    compensation: Компенсация
+    to_client: Клиенту
+    to_service: Службе
+    route_length: *route_length
+    price: *price
+    out_of_town: *out_of_town
+    additional_cost: *additional_cost
+    idle_time: *idle_time
+    hourly: *hourly
+    car: Машина
+
+search_type:
+  street: Улицы
+  object: Объекты
+  localObject: Локальные объекты
+
+driving_type:
+  direct: По прямой
+  driving: Оптимальный
+  driving-shortest: Кротчайший
+
+distance_calc_methods:
+  none: Отсутствует
+  direct: По прямой
+  osm: OSM
+
+routes:
+  main: Главная
+  settings: Настройки
+  interface: Интерфейс
+  map: Карта
+  orders: Заказы
+  executor-app: Приложение исполнителя
+  client-app: Клиентское приложение
+  messages: Сообщения
+  payment-systems: Платежные системы
+  accounting: Бухгалтерия
+  reports: Отчеты
+  archives: Архивы
+  accounts: Учетные записи
+  crews: Экипажи
+  customers: Заказчики
+  blacklist: Черные списки
+  third-party-modules: Внешние модули
+  finances: Финансы
+  tariffs: Тарифы
+  order-exchange: Обмен заказами
+  voip: IP Телефония
+  charts: Графики
+
+mainPage:
+  accounting: # page
+    title: Бухгалтерия
+
+    executors:
+      title: Исполнители
+
+    executorBonuses:
+      title: Бонусы исполнителей
+
+    customerBonuses:
+      title: Бонусы заказчиков
+
+    bankAccounts:
+      title: Безналичные счета
+
+    agents:
+      title: Агенты
+
+    loyaltyProgram:
+      title: Программа лояльности
+
+  reports: # page
+    title: Отчеты
+
+    charts:
+      title: Графики
+      noChart: График не сформирован
+
+      # tabs:
+      byOrders:
+        title: По заказам
+        total: Всего заказов
+        opened: Открытых
+        closed: Закрытых
+
+      type:
+        linear: Линейный
+        columnar: Столбиковый
+        circular: Круговой
+
+      interval:
+        hour: По часам
+        day: По дням
+        month: По месяцам
+        year: По годам
+
+  archives: # page
+    title: Архивы
+
+    orders:
+      title: Заказы
+      modal:
+        title: Информация о заказе
+
+        tabs:
+          map: Карта
+          history: История
+          events: События
+          audioRecords: Прослушка
+          files: Файлы
+          notes: Заметки
+
+        map:
+          polygons:
+            sector: Сектор
+            parking: Стоянка
+            priceZone: Ценовая зона
+
+          badges:
+            route: Маршрут
+            track: Трек
+            sectors: Сектора
+            parking: Стоянки
+            priceZones: Ценовые зоны
+
+        history:
+          action:
+            create: Заказ создан
+            update: Заказ обновлен
+            delete: Заказ удален
+            close: Заказ закрыт
+            revert: Заказ возвращён из архива
+            unknown: Неизвестное действие
+
+    driverStatus:
+      title: Состояние водителей
+
+    ratings:
+      title: Рейтинги
+
+    gpsLog:
+      title: Журнал GPS
+
+      driverCallsign: Позывной водителя
+      licensePlate: Гос. номер
+      parkNumber: Парковый номер
+
+    messages:
+      title: Сообщения
+
+    driverShifts:
+      title: Смены водителей
+
+    changeHistory:
+      title: История изменений
+
+  accounts: # page
+    title: Учетные записи
+
+    executors:
+      title: Исполнители
+
+    transport:
+      title: Транспорт
+
+    users:
+      title: Пользователи
+
+    roles:
+      title: Должности
+
+    carParks:
+      title: Автопарки
+
+    schedules:
+      title: Смены / графики работы
+
+  crews: # page
+    title: Экипажи
+
+    general:
+      title: Общие
+
+  customers: # page
+    title: Заказчики
+
+    clients:
+      title: Клиенты
+
+      main:
+        topRow:
+          balance: *balance
+          bonusBalance: *bonusBalance
+          bonusRides: *bonusRides
+          rideCount: *rideCount
+          orderCount:
+            title: Кол-во заказов
+
+            total: Всего
+            completed: Успешних
+            cancelled: Просчетов
+            orderEstimationCount: Отменённых
+            canceledCarFound: По отсутствию транспорта
+
+        personalData:
+          title: Персональные данные
+
+          name: Имя
+          surname: Фамилия
+          fatherName: Отчество
+
+          birthDate: Дата рождения
+          gender: *gender
+
+          mainPhone: Основной телефон
+          additionalPhone: Дополнительный телефон
+
+        additionalData:
+          title: Дополнительные данные
+
+          clientGroup: Группа клиентов
+          mainLoyaltyProgram: Осн. программа лояльности
+          additionalLoyaltyProgram: Доп. программа лояльности
+          bonusCard: Бонусная карта
+          tariff: Тариф
+          vehicleClass: Класс транспорта
+
+        other:
+          title: Другое
+
+          status: *status
+          company: *company
+          registrationCity: Город регистрации
+          lastRideCity: Город последней поездки
+
+      options:
+        permissions: Разрешения
+        smsNotification: Уведомления по СМС
+
+      addresses:
+        main: Основной
+        rideCount: *rideCount
+        settlement: Город
+        street: Улица
+        house: Дом
+
+    counterparties:
+      title: Контрагенты
+
+    agents:
+      title: Агенты
+
+    clientGroups:
+      title: Группы клиентов
+
+    counterpartyGroups:
+      title: Группы контрагентов
+
+    agentGroups:
+      title: Группы агентов
+
+  blacklist: # page
+    title: Черные списки
+
+    customers:
+      title: Черный список заказчиков
+
+    executors:
+      title: Черный список исполнителей
+
+    transport:
+      title: Черный список транспорта
+
+  thirdPartyModules: # page
+    title: Внешние модули
+
+    general:
+      title: Общие
+
+  finances: # page
+    title: Финансы
+
+    executorTariffPlans:
+      title: Тарифные планы для исполнителей
+
+    customerTariffPlans:
+      title: Тарифные планы для заказчиков
+
+    userTariffPlans:
+      title: Тарифные планы для пользователей
+
+    executorPenalties:
+      title: Штрафы для исполнителей
+
+    customerPenalties:
+      title: Штрафы для заказчиков
+
+    userPenalties:
+      title: Штрафы для пользователей
+
+  tariffs: # page
+    title: Тарифы
+
+    general:
+      title: Общие
+
+  preferences: # page
+    title: Справочники
+
+    general:
+      title: Общие
+
+settings:
+  title: Настройки
+  you_have_unsaved_changes: У вас есть не сохраненные изменения! Сохранить?
+
+  interface: # page
+    title: Интерфейс
+
+    fonts: # tab
+      title: Шрифты
+      tableFontSize: Размер шрифтов таблицы заказов
+
+    colors: # tab
+      title: Цвета
+
+      groups:
+        orderColors: Ручное выделение заказов цветом
+
+      options:
+        activeOrder: Выделенный заказ
+
+        color1: Цвет 1
+        color2: Цвет 2
+        color3: Цвет 3
+        color4: Цвет 4
+        color5: Цвет 5
+        color6: Цвет 6
+        color7: Цвет 7
+        color8: Цвет 8
+        color9: Цвет 9
+        color10: Цвет 10
+
+    keybinds: # tab
+      title: Горячие клавиши
+
+      groups:
+        orderPage: &orderPage Страница заказов
+        orderModal: &orderModal Карточка заказов
+        pointModal: &pointModal Карточка поиска точек
+        colors: Ручное выделение заказов цветом
+
+      keys:
+        newOrder: Создать новый заказ
+        editOrder: Редактировать активный заказ
+        closeOrder: Закрыть заказ
+        copyOrder: Копировать заказ
+
+        color1: Цвет 1
+        color2: Цвет 2
+        color3: Цвет 3
+        color4: Цвет 4
+        color5: Цвет 5
+        color6: Цвет 6
+        color7: Цвет 7
+        color8: Цвет 8
+        color9: Цвет 9
+        color10: Цвет 10
+
+        addPoint: Добавить точку
+        insertPoint: Вставить точку
+        editPoint: Редактировать точку
+        deletePoint: Удалить точку
+
+        tab1: Переключиться на 1 вкладку
+        tab2: Переключиться на 2 вкладку
+        tab3: Переключиться на 3 вкладку
+        tab4: Переключиться на 4 вкладку
+        tab5: Переключиться на 5 вкладку
+        tab6: Переключиться на 6 вкладку
+        tab7: Переключиться на 7 вкладку
+        tab8: Переключиться на 8 вкладку
+        tab9: Переключиться на 9 вкладку
+        tab10: Переключиться на 10 вкладку
+        tab11: Переключиться на 11 вкладку
+        tab12: Переключиться на 12 вкладку
+
+        searchFilterStreet: Отфильтровать поиск по улицам
+        searchFilterObjects: Отфильтровать поиск по внешним объектам
+        searchFilterLocalObjects: Отфильтровать поиск по локальным объектам
+
+  orders: # page
+    title: Заказы
+
+  ordersDistribution: # page
+    title: Распределение заказов
+
+  orderExchange: # page
+    title: Обмен заказами
+
+    general:
+      title: Общие
+
+  map: # page
+    title: Карта
+    general: # tab
+      title: Общие
+      minSearchQueryLength: Мин. количество символов для отправки запроса на поиск
+      inputRequestDelayMs: Задержка запроса при вводе
+      coordinateExpirationMs: Время валидности координат водителя
+      coordinateRequestIntervalMs: Время обновления координат водителя
+      revealRadiusMeters: Радиус для определения адреса в обратном геокодировании
+      searchRadiusMeters: Радиус для поиска
+      addressCacheExpirationMs: Кэширование адресов
+      mapLanguage: Язык карты
+      routeCalculationMode: Настройки маршрута
+      defaultSearchType: Тип поиска по умолчанию
+      displayLocalObjectsInClientApp: Отображать локальные объекты в клиентском приложении
+      calculateExtraDistance: Учитывать доезд к дому при расчете маршрута
+
+  executorApp: # page
+    title: Приложение исполнителя
+
+    general: # tab
+      title: Общие
+      coordinateSyncTime: Интервал передачи GPS координат исполнителя
+      defaultOrdersDisplayRadius: Радиус для отображения заказов по умолчанию
+      pickupDistanceCalculationIntervalRadius: Интервал передачи расстояния от исполнитель до адрес подачи
+      pickupDistanceCalculationMinSpeed: Минимальная скорость для запроса на получение нового расстояния от исполнитель до адрес подачи
+      pickupDistanceCalculationType: Метод расчета дистанции от исполнителя до адреса подачи
+
+    interface_general: # tab
+      title: Интерфейс / Общие
+
+      options:
+        displayLiveTab: Разрешить свободный эфир
+        separatePreliminaryOrders: Заказы на время отображать отдельной вкладкой
+        menuItemsLayout: "Расположение пунктов меню:"
+        freeStatus: Статус "Свободен / занят"
+        danger: Опасность
+
+      menuLayoutItems:
+        main: Главная
+        orders: Заказы
+        map: Карта
+        settings: Настройки
+        chat: Чат
+
+      toggleGroups:
+        filter:
+          title: Фильтр по заказам
+          pickupSector: Сектор подачи
+          destinationSector: Сектор назначения
+          radius: Радиус
+          onlyOwnOrders: Только свои заказы
+          cost: Стоимость заказа
+          costPerKm: Стоимость 1 км
+          routeLength: Длина маршрута
+          distanceToPickup: Расстояние до подачи
+
+        sort:
+          title: Сортировка по заказам
+          acceptDate: дата/время приема
+          ownOrders: Свои заказы
+          cost: Стоимость заказ
+          costPerKm: Стоимость километра
+          routeLength: Длина маршрута
+
+        parking:
+          title: Постановка в сектор / стоянку
+          park: Стать на стоянку
+          getOutParking: Сняться со стоянки
+          giveUpParking: Уступить очередь на стоянке
+
+        call:
+          title: Связь
+          callDispatcher: Звонок в диспетчерскую
+          requestCallback: Запросить обратный звонок
+
+        currentBalance:
+          title: Текущий баланс
+          allowTransactionsView: Разрешить просмотр транзакций
+
+        income:
+          title: Доход исполнителя
+          total: Общая сумма дохода
+          totalOrders: Всего заказов
+          completed: Выполнено
+          cash: Наличные
+          nonCash: Безналичные
+          card: Оплата картой
+          compensation: С компенсацией
+          clientRefusal: Отказ клиента
+          driverRefusal: Отказ водителя
+          balanceReplenishment: Пополнение баланса
+          commission: Комиссия
+          subscriptionFee: Абонплата
+          additionalPayment: Дополнительная оплата
+          fines: Штрафы
+          bonuses: Бонусы
+
+        taximeter:
+          title: Таксометр
+          order: По заказу
+          ownOrder: Собственный заказ
+
+        ownOrder:
+          title: Собственный заказ
+          byPoints: По точкам
+          totalCost: Общая стоимость
+
+        rating:
+          title: Рейтинг
+          allowHistoryView: Разрешить просмотр истории
+
+        chat:
+          title: Чат
+          dispatcher: Диспетчерская
+          executors: Исполнители
+          clients: Клиенты
+
+    interface_orders: # tab
+      title: Интерфейс / Заказы
+
+      groups:
+        free_air: Свободный эфир
+        required_order: Обязательный заказ
+        order_in_progress: Заказ на выполнении
+        order_from_exchange_server: Заказ с сервера обмена
+
+      options:
+        displayDistance: Отображать расстояние (исполнитель - адрес подачи)
+        displayCost: Отображать стоимость заказа
+        displayRouteLength: Отображать длину маршрута
+        displayAverageCostPerKm: Отображать средню стоимость 1 км
+        displayRideCount: Отображать количество поездок
+        displayVehicleClass: Отображать класс транспорта
+        displayClientStatus: Отображать статус клиента (новый / постоянный)
+        displaySectors: Отображать сектора
+        displayNotes: Отображать заметки
+        displayServices: Отображать услуги
+
+      order_points:
+        first: Отображать только первую точку заказа
+        first_and_last: Отображать первую и последнюю точку заказ
+        all: Отображать все точки заказа
+
+    interface_map: # tab
+      title: Интерфейс / Карта
+
+      displayMap: Отображать вкладку карта
+      displayExecutors: Отображать исполнителей на карте
+      displayOrders: Отображать заказы на карте
+
+  clientApp:
+    title: Клиентское приложение
+    general:
+      title: Общие
+
+  messages:
+    title: Сообщения
+    templatesSms:
+      title: Шаблоны SMS
+    providerSms:
+      title: Провайдер SMS
+  paymentSystems:
+    title: Платежные системы
+    general:
+      title: Общие
+
+  voip:
+    title: IP Телефония
+    general:
+      title: Общие
+
+permissions:
+  sudo:
+    order:
+      label: Заказы
+
+      create:
+        label: Создавать заказы
+      update:
+        label: Изменять заказы
+      delete:
+        label: Удалять заказы
+      view:
+        label: Просматривать заказы
+
+    accounts:
+      label: Учетные записи
+
+      executor:
+        label: Исполнители
+
+        create:
+          label: Создавать исполнителей
+        update:
+          label: Изменять исполнителей
+        delete:
+          label: Удалять исполнителей
+        view:
+          label: Просматривать исполнителей
+
+      dispatcher:
+        label: Пользователи
+
+        create:
+          label: Создавать пользователей
+        update:
+          label: Изменять пользователей
+        delete:
+          label: Удалять пользователей
+        view:
+          label: Просматривать пользователей
+
+      role:
+        label: Должности
+
+        create:
+          label: Создавать должности
+        update:
+          label: Изменять должности
+        delete:
+          label: Удалять должности
+        view:
+          label: Просматривать должности
+
+days-of-week:
+  monday: Понедельник
+  tuesday: Вторник
+  wednesday: Среда
+  thursday: Четверг
+  friday: Пятница
+  saturday: Суббота
+  sunday: Воскресенье

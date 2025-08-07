@@ -1,0 +1,7 @@
+.rs-table-body-row-wrapper {
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+}
+
+@import "rsuite/dist/rsuite.css";

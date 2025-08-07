@@ -1,0 +1,68 @@
+.wrapper {
+  width: 290px;
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background: #ffffff;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  margin-bottom: 6px;
+
+  animation: opacity 1s;
+}
+
+.image {
+  background: url(./images/bx_bxs-user-circle.png);
+}
+
+.accept {
+  background: url(./images/green-button.png);
+  cursor: pointer;
+}
+
+.reject {
+  background: url(./images/red-button.png);
+  cursor: pointer;
+}
+
+.item {
+  width: 32px;
+  height: 32px;
+}
+
+.contentWrapper {
+  display: flex;
+  gap: 13px;
+}
+
+.name {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 17px;
+  color: #21333f;
+}
+
+.number {
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 14px;
+
+  color: #647079;
+}
+
+.buttons {
+  width: auto;
+  display: flex;
+  gap: 7px;
+}
+
+@keyframes opacity {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,18 @@
+.main {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.panel {
+  display: flex;
+  gap: 20px;
+}
+
+.mapWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}

@@ -1,0 +1,98 @@
+.textInput {
+  width: 175px;
+  height: 32px;
+}
+
+.textInput input {
+  height: 32px;
+  background: #ffffff !important;
+  border: 1px solid #dee0e2 !important;
+  box-sizing: border-box !important;
+  border-radius: 5px !important;
+}
+
+.textInput input:hover {
+  background: #ffffff;
+  border: 1px solid #21333f !important;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+.textInput input:focus {
+  background: #ffffff !important;
+  border: 1px solid #03a9f4 !important;
+  box-sizing: border-box !important;
+  border-radius: 5px !important;
+}
+
+.textInput input:disabled {
+  background: #e9e9e9 !important;
+  border: 1px solid #dee0e2 !important;
+  box-sizing: border-box !important;
+  border-radius: 5px !important;
+  color: #9ba3a8 !important;
+}
+
+.tips {
+  position: absolute;
+  /* width: 100%; */
+  border: 1px solid #dee0e2;
+  max-height: 400px;
+  overflow-y: auto;
+  z-index: 9999;
+  border-radius: 5px;
+}
+
+.tipsDefault {
+  width: 100%;
+  position: absolute;
+  border: 1px solid #dee0e2;
+  max-height: 400px;
+  overflow-y: auto;
+  z-index: 9999;
+}
+
+.tip {
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  justify-content: center;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  border-bottom: 1px solid #a6e3ff;
+  cursor: pointer;
+}
+
+.tipDefault {
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  justify-content: center;
+  overflow-x: hidden;
+  border-radius: 5px;
+}
+
+.tip:hover {
+  background: #e9e9e9;
+}
+
+.tip:last-child {
+  border-bottom: 0px solid #03a9f4;
+}
+
+.tipText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tipTextDescription {
+  color: #7d878e;
+  font-size: 11px;
+}
+
+.wrapper {
+  position: relative;
+}

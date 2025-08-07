@@ -1,0 +1,30 @@
+.header {
+  width: 290px;
+  height: 31px;
+  background: #ffffff;
+  color: #21333f;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 16px;
+  padding: 0px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.searchInput {
+  width: 289px;
+  height: 51px;
+  font-size: 24px;
+  line-height: 29px;
+  display: flex;
+  align-items: center;
+  padding: 11px 15px;
+  color: rgba(33, 51, 63, 1);
+  background: #ffffff;
+}
